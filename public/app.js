@@ -1,3 +1,4 @@
+let undeclaredFrontendVariable;
 document.getElementById('jsErrorBtn').addEventListener('click', () => {
     document.getElementById('status').innerText = 'JS 错误已触发';
     // 模拟一个未声明变量的 JS 运行时错误
